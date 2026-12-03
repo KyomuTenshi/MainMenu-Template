@@ -73,3 +73,14 @@ crashlytics-build.properties
 # Temporary auto-generated Android Assets
 /[Aa]ssets/[Ss]treamingAssets/aa.meta
 /[Aa]ssets/[Ss]treamingAssets/aa/*
+
+# macOS
+.DS_Store
+
+# Third-party assets are kept out of the repository
+/[Aa]ssets/_ThirdParty/
+/[Aa]ssets/_ThirdParty.meta
+
+# Scene backups made by Tools > Ashen Menu > Rebuild Scenes
+/[Aa]ssets/_Project/Scenes/Backup/
+/[Aa]ssets/_Project/Scenes/Backup.meta
