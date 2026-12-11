@@ -1,0 +1,147 @@
+# Перевод интерфейса: русский текст <TAB> английский.
+# Русский текст слева должен совпадать с тем, что написано в меню. Перенос строки пишется как \n.
+Продолжить	Resume
+Настройки	Settings
+Главное меню	Main Menu
+ З	 G
+Выбор	Select
+Принять	Confirm
+Назад	Back
+Общая громкость	Master Volume
+Громкость музыки	Music Volume
+Громкость эффектов	Effects Volume
+Чувствительность мыши	Mouse Sensitivity
+Блок	Guard
+ПРОДОЛЖИТЬ	CONTINUE
+ВЫЙТИ	EXIT
+Выйти в главное меню?	Return to the main menu?
+Язык	Language
+Изменить	Adjust
+Новая игра	New Game
+Загрузить игру	Load Game
+Выход	Exit
+Нажмите любую кнопку	Press Any Button
+Графика	Graphics
+Звук	Sound
+Игра	Gameplay
+Вернуться	Return
+Управление	Controls
+Яркость экрана	Screen Brightness
+Разрешение	Resolution
+Режим экрана	Screen Mode
+Качество графики	Graphics Quality
+Вертикальная синхронизация	Vertical Sync
+Чувствительность управления	Controller Sensitivity
+Вертикальная ориентация	Vertical Orientation
+↑ и ↓ — выбор пункта, ← и → — изменение значения.	Use ↑ and ↓ to select an option and ← and → to adjust it.
+Применить изменения	Apply Changes
+Сбросить настройки	Restore Default Settings
+Настройки · Игра	Settings · Gameplay
+Движение	General Movement
+Взаимодействие	Interact · Pick Up
+Журнал	Journal
+Бег · Прыжок	Sprint · Jump
+Фонарь	Lantern
+F — зажечь / погасить	F — light / extinguish
+Молитва пепла	Prayer of Ash
+Q — принести реликвию	Q — offer a relic
+Пауза	Pause
+Прицел · Фокус	Aim · Focus
+Правая кнопка мыши	Right Mouse
+Удар	Strike
+Левая кнопка мыши	Left Mouse
+Настройте яркость так, чтобы была видна только правая картинка.	Adjust until only the right image is visible.
+Enter / Esc  —  назад	Enter / Esc  —  return
+Загрузка	Now Loading
+Да	Yes
+Нет	No
+Вкл	On
+Выкл	Off
+Применить	Apply
+Отменить	Discard
+Лёгкая	Easy
+Обычная	Normal
+Сложная	Hard
+Текущая сложность:	Current Difficulty Level:
+Уровень 1	Level 1
+Уровень 	Level 
+Дата	Date
+Время в игре	Total Play Time
+Локация	Location
+Нет данных	No Data
+Начать новое путешествие с первой страницы.	Begin a new journey from the first page.
+Продолжить путешествие из одного из сохранений.	Continue a journey recorded in one of the save files.
+Настройки графики, звука и игры.	Adjust graphics, sound and gameplay settings.
+Закрыть книгу и покинуть этот мир.	Close the book and leave this world.
+Яркость, разрешение и качество изображения.	Adjust brightness, resolution and image quality.
+Громкость музыки и звуковых эффектов.	Adjust the volume of music and sound effects.
+Чувствительность камеры и схема управления.	Adjust camera sensitivity, language and review the controls.
+Вернуться на титульный экран.	Return to the title menu.
+В журнале не найдено сохранений.	No game data could be found in the journal.
+Применить внесённые изменения?	Apply the changes you have made?
+Применить и записать изменения на этой странице.	Apply and record the changes made on this page.
+Сбросить настройки этой страницы.	Restore the default settings for this page.
+Сбросить настройки этой страницы?	Restore the default settings for this page?
+Вернуться в меню настроек.	Return to the options menu.
+Яркость экрана. Нажмите, чтобы открыть калибровочную таблицу.	Adjust screen brightness. Confirm to open the calibration chart.
+Разрешение экрана. Применяется после записи изменений.	Select the screen resolution. Applied when changes are recorded.
+Полноэкранный режим или окно.	Play in full screen or in a window.
+Общее качество теней, текстур и эффектов.	Select the overall quality preset.
+Синхронизация кадров с экраном против разрывов.	Synchronise frames with the display to prevent tearing.
+Общая громкость.	Adjust the overall volume.
+Громкость фоновой музыки.	Adjust the volume of background music.
+Громкость звуковых эффектов.	Adjust the volume of sound effects.
+Скорость реакции камеры на мышь и геймпад.	Adjust how quickly the camera responds to the controller and mouse.
+Инвертировать вертикальное движение камеры.	Invert vertical camera movement.
+Схема управления клавиатурой и мышью.	Review the keyboard and mouse controls.
+Полный экран	Full Screen
+В окне	Windowed
+Инвертирована	Inverted
+Яркость	Brightness
+Настройки графики	Graphics settings
+Настройки звука	Sound settings
+Настройки игры	Gameplay settings
+Выберите уровень сложности.	Select the game's difficulty level.
+Выберите сохранение для загрузки.	Select the game data you'd like to load.
+Выберите файл для сохранения новой игры.	Select a save file to store your new game data.
+Выберите файл для сохранения игры.	Select a save file to store your game data.
+В этом файле нет данных.	This file contains no data.
+Сохраните игру в этот пустой файл.	Store your game data in this empty file.
+Игра записана в журнал.	Your game data has been recorded in the journal.
+Перезаписать это сохранение?\nЗапись в файле будет потеряна.	Overwrite this game data?\nThe record in this file will be lost.
+Враги слабее, а вы получаете меньше урона.	Enemies are weaker and you take less damage.
+Враги крепче, а каждая рана глубже.	Enemies are tougher and every wound runs deeper.
+Обычная сложность по умолчанию.	The standard (default) difficulty setting.
+Пролог	Prologue
+Руины Сен-Вэля	Ruins of Saint Vael
+Тени	Shadows
+Сглаживание	Anti-Aliasing
+Масштаб рендера	Render Scale
+Качество текстур	Texture Quality
+Ограничение кадров	Frame Rate Limit
+Дальность травы	Grass Distance
+Низкие	Low
+Средние	Medium
+Высокие	High
+Низкая	Low
+Средняя	Medium
+Высокая	High
+Полное	Full
+Половина	Half
+Четверть	Quarter
+Без ограничений	Unlimited
+Качество и дальность теней.	Shadow quality and distance.
+Сглаживание краёв: FXAA быстрее, SMAA чище.	Edge smoothing: FXAA is faster, SMAA is cleaner.
+Ниже 100% — больше кадров, картинка мягче.	Below 100% gives more frames and a softer image.
+Разрешение текстур. Меньше — экономит видеопамять.	Texture resolution. Lower saves video memory.
+Предел частоты кадров, когда вертикальная синхронизация выключена.	Frame rate cap when vertical sync is off.
+Как далеко видна трава и цветы.	How far grass and flowers are drawn.
+Язык интерфейса и текста.	Interface and text language.
+Колокола Сен-Вэля не звонили сто зим,\nно каждую ночь я слышу их во сне.	The bells of Saint Vael have not rung in a hundred winters,\nyet every night I hear them in my sleep.
+Здесь пепел падает, как снег, и никогда не тает,\nа что горело — уже никто не помнит.	Ash falls like snow here. It never melts,\nand no one remembers what burned.
+Я вписал твоё имя на последнюю страницу,\nчтобы у книги появилась причина закончиться.	I wrote your name on the last page\nso that the book would have a reason to end.
+Мост сломали задолго до войны.\nМы просто перестали делать вид, что его починят.	The bridge was broken long before the war.\nWe simply stopped pretending it would be mended.
+Сохранить	Save
+Вернуться в игру.	Return to the game.
+Записать игру в один из файлов.	Record your game in one of the files.
+Вернуться на титульный экран. Несохранённый прогресс пропадёт.	Return to the title screen. Unsaved progress will be lost.
