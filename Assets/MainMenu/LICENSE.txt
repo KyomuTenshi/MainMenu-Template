@@ -1,0 +1,57 @@
+Unity Main Menu Template
+https://kyomutenshi.itch.io/unity-main-menu-template
+Published by Piperite Games on itch.io.
+
+==============================
+ENGLISH
+==============================
+
+WHO MADE WHAT
+- Code: (c) 2026 KyomuTenshi.
+- Menu art: @dennybellys (Instagram: https://www.instagram.com/dennybellys/), used with permission.
+- Fonts: Cinzel and EB Garamond, SIL Open Font License 1.1 (license files in Fonts/).
+- Controls diagrams (keyboard and gamepads): generated with AI for this template.
+- Gamepad button icons: Kenney Input Prompts, CC0 (Art/License.txt).
+- Loading screen figure: original by @dennybellys, edited with AI for this template.
+- Placeholder sounds, logo and ornament placeholders: made for this template.
+
+YOU MAY
+- Use this asset in your games, including commercial ones.
+- Modify it for your project.
+
+YOU MAY NOT
+- Resell or redistribute the asset itself or its art, even modified (as a template, an asset pack or separate files).
+- Claim it as your own.
+
+The fonts and the Kenney icons keep their own free licenses (OFL and CC0).
+
+NOTES
+- Music is not included: add your own.
+- The asset is provided "as is", without warranty of any kind.
+
+==============================
+РУССКИЙ
+==============================
+
+АВТОРЫ
+- Код: (c) 2026 KyomuTenshi.
+- Арт меню: @dennybellys (Instagram: https://www.instagram.com/dennybellys/), используется с разрешения автора.
+- Шрифты: Cinzel и EB Garamond, лицензия SIL Open Font License 1.1 (файлы лицензий в папке Fonts/).
+- Схемы управления (клавиатура и геймпады): созданы с помощью ИИ для этого шаблона.
+- Значки кнопок геймпада: Kenney Input Prompts, CC0 (Art/License.txt).
+- Фигурка на экране загрузки: оригинал @dennybellys, обработан с помощью ИИ для этого шаблона.
+- Звуки-заглушки, заглушки логотипа и орнамента: сделаны для этого шаблона.
+
+МОЖНО
+- Использовать ассет в своих играх, в том числе коммерческих.
+- Менять его под свой проект.
+
+НЕЛЬЗЯ
+- Перепродавать или распространять сам ассет или его арт, даже изменённый (как шаблон, пак или отдельные файлы).
+- Выдавать его за свой.
+
+Шрифты и значки Kenney остаются под своими свободными лицензиями (OFL и CC0).
+
+ЗАМЕТКИ
+- Музыка не входит: добавьте свою.
+- Ассет предоставляется «как есть», без каких-либо гарантий.
