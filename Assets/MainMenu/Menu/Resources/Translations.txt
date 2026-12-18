@@ -1,0 +1,175 @@
+# Перевод интерфейса: русский текст <TAB> английский.
+# Русский текст слева должен совпадать с тем, что написано в меню. Перенос строки пишется как \n.
+Продолжить	Resume
+Настройки	Settings
+Главное меню	Main Menu
+ З	 G
+Выбор	Select
+Принять	Confirm
+Назад	Back
+Общая громкость	Master Volume
+Громкость музыки	Music Volume
+Громкость эффектов	Effects Volume
+Чувствительность мыши	Mouse Sensitivity
+Блок	Guard
+ПРОДОЛЖИТЬ	CONTINUE
+ВЫЙТИ	EXIT
+Выйти в главное меню?	Return to the main menu?
+Язык	Language
+Изменить	Adjust
+Новая игра	New Game
+Загрузить игру	Load Game
+Выход	Exit
+Нажмите любую кнопку	Press Any Button
+Графика	Graphics
+Звук	Sound
+Игра	Gameplay
+Вернуться	Return
+Управление	Controls
+Яркость экрана	Screen Brightness
+Разрешение	Resolution
+Режим экрана	Screen Mode
+Качество графики	Graphics Quality
+Вертикальная синхронизация	Vertical Sync
+Чувствительность управления	Controller Sensitivity
+Вертикальная ориентация	Vertical Orientation
+↑ и ↓ — выбор пункта, ← и → — изменение значения.	Use ↑ and ↓ to select an option and ← and → to adjust it.
+Применить изменения	Apply Changes
+Сбросить настройки	Restore Default Settings
+Настройки · Игра	Settings · Gameplay
+Движение	General Movement
+Взаимодействие	Interact · Pick Up
+Инвентарь	Inventory
+Бег · Прыжок	Sprint · Jump
+Фонарик	Flashlight
+Способность	Ability
+Пауза	Pause
+Прицел · Фокус	Aim · Focus
+Правая кнопка мыши	Right Mouse
+Левая кнопка мыши	Left Mouse
+Настройте яркость так, чтобы была видна только правая картинка.	Adjust until only the right image is visible.
+Enter / Esc  —  назад	Enter / Esc  —  return
+Загрузка	Now Loading
+Да	Yes
+Нет	No
+Вкл	On
+Выкл	Off
+Применить	Apply
+Отменить	Discard
+Лёгкая	Easy
+Обычная	Normal
+Сложная	Hard
+Текущая сложность:	Current Difficulty Level:
+Дата	Date
+Время в игре	Total Play Time
+Нет данных	No Data
+Начать новое путешествие с первой страницы.	Begin a new journey from the first page.
+Продолжить путешествие из одного из сохранений.	Continue a journey recorded in one of the save files.
+Настройки графики, звука и игры.	Adjust graphics, sound and gameplay settings.
+Закрыть книгу и покинуть этот мир.	Close the book and leave this world.
+Яркость, разрешение и качество изображения.	Adjust brightness, resolution and image quality.
+Громкость музыки и звуковых эффектов.	Adjust the volume of music and sound effects.
+Чувствительность камеры и схема управления.	Adjust camera sensitivity, language and review the controls.
+Вернуться на титульный экран.	Return to the title menu.
+В журнале не найдено сохранений.	No game data could be found in the journal.
+Применить внесённые изменения?	Apply the changes you have made?
+Применить и записать изменения на этой странице.	Apply and record the changes made on this page.
+Сбросить настройки этой страницы.	Restore the default settings for this page.
+Сбросить настройки этой страницы?	Restore the default settings for this page?
+Вернуться в меню настроек.	Return to the options menu.
+Яркость экрана. Нажмите, чтобы открыть калибровочную таблицу.	Adjust screen brightness. Confirm to open the calibration chart.
+Разрешение экрана. Применяется после записи изменений.	Select the screen resolution. Applied when changes are recorded.
+Полноэкранный режим или окно.	Play in full screen or in a window.
+Общее качество теней, текстур и эффектов.	Select the overall quality preset.
+Синхронизация кадров с экраном против разрывов.	Synchronise frames with the display to prevent tearing.
+Общая громкость.	Adjust the overall volume.
+Громкость фоновой музыки.	Adjust the volume of background music.
+Громкость звуковых эффектов.	Adjust the volume of sound effects.
+Скорость реакции камеры на мышь и геймпад.	Adjust how quickly the camera responds to the controller and mouse.
+Инвертировать вертикальное движение камеры.	Invert vertical camera movement.
+Схема управления клавиатурой и мышью.	Review the keyboard and mouse controls.
+Полный экран	Full Screen
+В окне	Windowed
+Инвертирована	Inverted
+Яркость	Brightness
+Настройки графики	Graphics settings
+Настройки звука	Sound settings
+Настройки игры	Gameplay settings
+Выберите уровень сложности.	Select the game's difficulty level.
+Выберите сохранение для загрузки.	Select the game data you'd like to load.
+Выберите файл для сохранения новой игры.	Select a save file to store your new game data.
+Выберите файл для сохранения игры.	Select a save file to store your game data.
+В этом файле нет данных.	This file contains no data.
+Сохраните игру в этот пустой файл.	Store your game data in this empty file.
+Игра записана в журнал.	Your game data has been recorded in the journal.
+Перезаписать это сохранение?\nЗапись в файле будет потеряна.	Overwrite this game data?\nThe record in this file will be lost.
+Враги слабее, а вы получаете меньше урона.	Enemies are weaker and you take less damage.
+Враги крепче, а каждая рана глубже.	Enemies are tougher and every wound runs deeper.
+Обычная сложность по умолчанию.	The standard (default) difficulty setting.
+Тени	Shadows
+Сглаживание	Anti-Aliasing
+Масштаб рендера	Render Scale
+Качество текстур	Texture Quality
+Ограничение кадров	Frame Rate Limit
+Дальность травы	Grass Distance
+Низкие	Low
+Средние	Medium
+Высокие	High
+Низкая	Low
+Средняя	Medium
+Высокая	High
+Полное	Full
+Половина	Half
+Четверть	Quarter
+Без ограничений	Unlimited
+Качество и дальность теней.	Shadow quality and distance.
+Сглаживание краёв: FXAA быстрее, SMAA чище.	Edge smoothing: FXAA is faster, SMAA is cleaner.
+Ниже 100% — больше кадров, картинка мягче.	Below 100% gives more frames and a softer image.
+Разрешение текстур. Меньше — экономит видеопамять.	Texture resolution. Lower saves video memory.
+Предел частоты кадров, когда вертикальная синхронизация выключена.	Frame rate cap when vertical sync is off.
+Как далеко видна трава и цветы.	How far grass and flowers are drawn.
+Язык интерфейса и текста.	Interface and text language.
+Здесь можно написать подсказку\nили цитату для экрана загрузки.	Write a tip or a quote\nfor the loading screen here.
+Фразы меняются в окне Main Menu ▸ Что можно изменить.	Edit these phrases in Main Menu ▸ What can be changed.
+Каждая фраза — отдельный пункт в списке Quotes.	Each phrase is a separate item in the Quotes list.
+Сохранить	Save
+Вернуться в игру.	Return to the game.
+Записать игру в один из файлов.	Record your game in one of the files.
+Вернуться на титульный экран. Несохранённый прогресс пропадёт.	Return to the title screen. Unsaved progress will be lost.
+Крестовина ← → ↓	D-pad ← → ↓
+Левый стик	Left Stick
+Правый стик · нажатие	Right Stick · Press
+Атака	Attack
+Сильная атака	Heavy Attack
+Уклонение	Dodge
+Прыжок	Jump
+Предмет	Use Item
+Смена оружия и предметов	Switch Weapon · Item
+Треугольник	Triangle
+Круг	Circle
+Квадрат	Square
+Крест	Cross
+Информация	Info
+Сохранение	Save
+Сохранённая игра.	Saved game.
+Игра на паузе.	Game paused.
+Нажмите Enter ещё раз.	Press Enter again.
+Выйти из игры?	Quit the game?
+Сохранить игру	Save Game
+Выйти из игры	Quit Game
+Инверсия оси Y	Invert Y axis
+Прогресс записывается в текущий файл сохранения.\nЗагрузить его можно в главном меню.	Your progress is written to the current save file.\nLoad it from the main menu.
+Сохранено в файл {0}.	Saved to file {0}.
+Не удалось сохранить игру.	Could not save the game.
+по экрану	by screen
+нет	none
+Сложность	Difficulty
+Сохранено	Last saved
+Изменения применены.	Changes applied.
+м	m
+WASD / стик — движение    Esc / Start — пауза	WASD / stick — move    Esc / Start — pause
+
+Камера	Camera
+Как назвать сохранение?	Name this save?
+Название сохранения	Save name
+Отмена	Cancel
