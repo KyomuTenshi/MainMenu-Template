@@ -73,3 +73,21 @@ crashlytics-build.properties
 # Temporary auto-generated Android Assets
 /[Aa]ssets/[Ss]treamingAssets/aa.meta
 /[Aa]ssets/[Ss]treamingAssets/aa/*
+
+# Optional styled art, not part of the repository / Необязательный стильный арт, не входит в репозиторий
+/StyledArt/
+
+# Готовые .unitypackage собираются вручную / Ready .unitypackage files are built by hand
+/Unity Packages/
+*.unitypackage
+*.unitypackage.meta
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+*.slnx
+
+# Studio logo, not part of the template
+/[Aa]ssets/PiperiteGames_Splash.png*
