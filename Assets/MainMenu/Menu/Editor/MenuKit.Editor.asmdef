@@ -1,0 +1,19 @@
+{
+    "name": "MenuKit.Editor",
+    "rootNamespace": "MenuKit.EditorTools",
+    "references": [
+        "MenuKit",
+        "UnityEngine.UI",
+        "Unity.InputSystem"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
